@@ -1,0 +1,37 @@
+[
+  {
+    "role": "Senior Software Engineer",
+    "company": "Experian Consumer Services",
+    "duration": "2024 - Present",
+    "description": "Leading development of Generative AI systems, LLM-powered products, and enterprise-grade RAG applications.",
+    "highlights": [
+      "Built scalable RAG pipelines for enterprise AI search",
+      "Designed multi-agent AI workflows",
+      "Reduced model inference latency by 35%",
+      "Improved AI response quality with evaluation frameworks"
+    ]
+  },
+  {
+    "role": "Senior Software Engineer",
+    "company": "Techout Solutions Pvt Ltd",
+    "duration": "2022 - 2024",
+    "description": "Developed NLP systems, recommendation engines, and model deployment pipelines.",
+    "highlights": [
+      "Built production ML APIs using FastAPI",
+      "Designed model monitoring workflows",
+      "Improved prediction accuracy by 18%",
+      "Automated retraining pipelines"
+    ]
+  },
+  {
+    "role": "Software Engineer",
+    "company": "Genuitec LLC",
+    "duration": "2022 - 2022",
+    "description": "Worked on backend engineering and ML-assisted automation systems.",
+    "highlights": [
+      "Developed REST APIs",
+      "Integrated ML models into production applications",
+      "Built scalable backend services"
+    ]
+  }
+]

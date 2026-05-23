@@ -1,0 +1,76 @@
+[
+  {
+    "title": "Financial Copilot",
+    "category": "Generative AI",
+    "description": "Built an AI-powered financial assistant using LLMs, RAG, and agentic workflows for financial insights and analytics.",
+    "tech_stack": [
+      "Python",
+      "LangChain",
+      "OpenAI",
+      "FastAPI",
+      "Vector DB",
+      "AWS"
+    ],
+    "impact": "Improved financial query automation and reduced manual analysis time by 60%",
+    "github": "https://github.com/placeholder/financial-copilot",
+    "demo": "https://demo-placeholder.com"
+  },
+  {
+    "title": "Multi-Agent Enterprise Search",
+    "category": "Generative AI",
+    "description": "Designed enterprise search platform with semantic retrieval, multi-agent routing, and knowledge graph integration.",
+    "tech_stack": [
+      "LangGraph",
+      "Neo4j",
+      "OpenAI",
+      "RAG",
+      "Python"
+    ],
+    "impact": "Enhanced enterprise knowledge retrieval accuracy by 40%",
+    "github": "https://github.com/placeholder/enterprise-search",
+    "demo": "https://demo-placeholder.com"
+  },
+  {
+    "title": "Resume Screening AI",
+    "category": "Machine Learning",
+    "description": "Developed AI-powered ATS scoring and candidate recommendation system.",
+    "tech_stack": [
+      "Python",
+      "NLP",
+      "Scikit-learn",
+      "FastAPI",
+      "AWS"
+    ],
+    "impact": "Reduced recruiter screening time by 50%",
+    "github": "https://github.com/placeholder/resume-screening",
+    "demo": "https://demo-placeholder.com"
+  },
+  {
+    "title": "LLM Evaluation Framework",
+    "category": "LLMOps",
+    "description": "Built evaluation pipeline for hallucination detection, prompt benchmarking, and model quality analysis.",
+    "tech_stack": [
+      "Python",
+      "LLMOps",
+      "Prompt Engineering",
+      "Evaluation Frameworks"
+    ],
+    "impact": "Improved production LLM reliability and quality monitoring",
+    "github": "https://github.com/placeholder/llm-evaluation",
+    "demo": "https://demo-placeholder.com"
+  },
+  {
+    "title": "Recommendation Engine",
+    "category": "Machine Learning",
+    "description": "Built personalized recommendation system using collaborative filtering and deep learning.",
+    "tech_stack": [
+      "PyTorch",
+      "Python",
+      "ML",
+      "Recommendation Systems"
+    ],
+    "impact": "Improved recommendation relevance by 25%",
+    "github": "https://github.com/placeholder/recommendation-engine",
+    "demo": "https://demo-placeholder.com"
+  }
+]

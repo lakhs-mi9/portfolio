@@ -1,0 +1,11 @@
+{
+  "Languages": ["Python",".Net","java", "SQL", "Bash"],
+  "Frameworks": ["LangChain", "Streamlit", "TensorFlow"],
+  "Cloud": ["AWS", "Azure", "GCP"],
+  "Tools": ["Docker", "Git", "Databricks", "SQL workbench","VS Code"],
+  "Backend / Serving": ["FastAPI", "Streamlit", "REST APIs", "Gradio"],
+  "Generative AI": ["RAG","LangChain", "LangGraph", "LlamaIndex","OpenAI API","Anthropic", "NLP", "Prompt Engineering","Fine tuning"],
+  "Machine Learning": [ "classification","Regression", "PyTorch","TensorFlow", "Transformers","Scikit-learn","XGBoost","Evaluation Frameworks", "Recommendation Systems", "Model Deployment", "Model Monitoring" ],
+  "MLOps / LLMOps": ["Docker","Kubernetes", "MLflow", "Airflow", "CI/CD", "Monitoring" ]
+}
+
